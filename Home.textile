@@ -6,7 +6,7 @@ h2. Getting Started
 <li><p>Install "Django":http://www.djangoproject.com and "Reversion":http://github.com/etianen/django-reversion.</p></li>
 <li><p>Clone yourself a copy of the Etianen.com CMS.</p></li>
 <li><p>Open up @src/example_site/settings/production.py@ in your favorite text editor. Set the @DATABASE_NAME@, @DATABASE_PASSWORD@, @DATABASE_USER@ and @MEDIA_ROOT@ to something sensible. The default @DATABASE_ENGINE@ is mysql, so you might want to change this too.</p></li>
-<li><p>Install a couple of extra CMS applications by adding "cms.apps.news", "cms.apps.links" and "cms.apps.contact" to the @INSTALLED_APPS@ setting.</p></li>
+<li><p>Install a couple of extra CMS applications by adding "cms.apps.feeds", "cms.apps.news", "cms.apps.links" and "cms.apps.contact" to the @INSTALLED_APPS@ setting.</p></li>
 <li><p>Run the following in a terminal:</p>
 <pre><code>$ export DJANGO_SETTINGS_MODULE=example_site.settings.local
 $ django-admin.py syncdb
