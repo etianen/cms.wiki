@@ -53,7 +53,7 @@ class MyModelDetailView(SearchMetaDetailView):
 ```
 
 If you don't like using class-based generic views, then you'll need to manually inject the SEO context variables into the
-template context like this:
+template context, like this:
 
 ```python
 from django.views import get_object_or_404, render
