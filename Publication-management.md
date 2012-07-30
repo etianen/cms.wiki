@@ -56,5 +56,3 @@ class MyModelAdmin(OnlineBaseAdmin):
     
 admin.site.register(MyModel, MyModelAdmin)
 ```
-
-
