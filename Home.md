@@ -36,4 +36,4 @@ it's features on to your current Django projects.
 * [[CMS core app]]
 * [[Pages app]]
 * [[Media app]]
-* [[Link app]]
+* [[Links app]]
