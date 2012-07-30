@@ -103,5 +103,7 @@ files, you'll be able to style up your site and get some pages online.
 
 ## Further reading
 
-Now that you've got a basic CMS site up and running, it's time to go back the documentation [[Home]] and read about some of
+Now that you've got a basic CMS site up and running, it's time to go back the [[documentation index|Home]] and read about some of
 the CMS features that you can use to enhance your site.
+
+* [[Documentation index|Home]]
