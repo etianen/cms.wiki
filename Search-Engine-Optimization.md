@@ -5,7 +5,7 @@ you by providing an SEO framework that can be easily integrated with your Django
 [[Pages app]].
 
 
-## Installing the publication management framework
+## Installing the SEO framework
 
 **Note:** If you create a [[default CMS project|Creating a new etianen-cms project]], then this will be installed for you.
 
@@ -35,6 +35,24 @@ class MyModel(SearchMetaBase):
     name = models.CharField(max_length=100)
     def __unicode__(self):
         return self.name
+```
+
+To integrate the admin SEO controls, make sure to register your model with a subclass of `SearchMetaBaseAdmin`:
+
+```python
+from django.contrib import admin
+from cms.admin import SearchMetaBaseAdmin
+
+class MyModelAdmin(SearchMetaBaseAdmin):
+    fieldsets = (
+        (None, {
+            "fields": ("name",),
+        },
+        SearchMetaBaseAdmin.PUBLICATION_FIELDS,
+        SearchMetaBaseAdmin.SEO_FIELDS,
+    ) 
+    
+admin.site.register(MyModel, MyModelAdmin)
 ```
 
 **Note:** Since `SearchMetaBase` is a subclass of `OnlineBase`, all SEO-friendly models will be integrated with the [[Publication management]]
