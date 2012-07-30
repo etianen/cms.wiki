@@ -1,0 +1,120 @@
+# Custom page templates
+
+The [[default CMS project|Creating a new etianen-cms project]] creates one page template with a single content area called
+`content_primary`. In etianen-cms, all page templates are represented by Django models. In the default CMS project, you can
+see this under `apps/site/models.py`.
+
+Here's a minimalist page template model that you can use in your project:
+
+```python
+from cms.models import HtmlField
+from cms.apps.pages.models import ContentBase
+
+class Content(ContentBase):
+    
+    content_primary = HtmlField(
+        "primary content",
+        blank = True
+    )
+```
+
+
+## Creating new page templates
+
+
+You can create another page template by defining another model. Here's a different page template with two content areas and
+a tagline.
+
+```python
+class CustomContent(ContentBase):
+    
+    tagline = models.CharField(
+        max_length = 100,
+    )
+    
+    content_primary = HtmlField(
+        "primary content",
+        blank = True
+    )
+    
+    content_secondary = HtmlField(
+        "primary content",
+        blank = True
+    )
+```
+
+Now that you've added a new page template to your project, you'll be given the option to use it when you create a new
+page using the CMS admin.
+
+
+## Modifying existing page templates
+
+If you've just created a [[default CMS project|Creating a new etianen-cms project]], and want to modify the built-in template,
+or have an existing project and you need to add or remove template fields, then you can simply edit the model definitions and
+migrate your database to reflect the new Django model.
+
+Migrating databases used to be difficult, but thanks to [South](http://south.aeracode.org/) it's now easy. If you've just
+created a [[default CMS project|Creating a new etianen-cms project]], then you'll already have South installed, so you 
+can migrate your model changes to the database by running the following management commands:
+
+```python
+./manage.py schemamigration site --auto
+./manage.py migrate site
+```
+
+If you don't know how South works, then it's well worth heading down to their site to [read over the documentation](http://south.aeracode.org/).
+
+
+## Defining HTML templates
+
+It's not enough to simply create new page template models - you'll also want to create some custom HTML layouts to be used by these templates.
+
+When a page template model is rendered, it looks for Django template files in the following order:
+
+```python
+(
+    "{app_label}/{model_name}.html",
+    "{app_label}/base.html",
+    "base.html",
+)
+```
+
+For example, a model named `CustomContent` in the `site` app would try to render the following templates:
+
+```python
+(
+    "site/customcontent.html",
+    "site/base.html",
+    "base.html",
+)
+```
+
+
+## A basic HTML template
+
+A basic template file for our `CustomContent` class might look like this (inheriting from a default CMS `base.html` file):
+
+```html
+{% extends "base.html" %}
+
+{% block header_group %}
+    <hgroup>
+        {{block.super}}
+        <h2>{{pages.current.content.tagline}}</h2>
+    </hgroup>
+{% endblock %}
+
+{% block content_primary %}
+    {# This block is a repeat of the same block found in "base.html", included here for completeness. #}
+    {{pages.current.content.content_primary|html}}
+{% endblock %}
+
+{% block content_secondary %}
+    {{pages.current.content.content_secondary|html}}
+{% endblock %}
+```
+
+This template should then be saved as `site/customcontent.html`, thus linking it to the `CustomContent` model.
+
+For a description of the `pages` context object and the `html` filter, please check out [[Using pages in your templates]]
+and [[HTML processing]] respectively.

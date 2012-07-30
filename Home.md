@@ -17,6 +17,7 @@ it's features on to your current Django projects.
 ## Features
 
 * [[Custom page templates]]
+* [[Using pages in your templates]]
 * [[Publication management]]
 * [[Search Engine Optimization]]
 * [[Sitemaps]]
@@ -29,7 +30,6 @@ it's features on to your current Django projects.
 
 * [[Base model classes]]
 * [[Base view classes]]
-* [[Context processors]]
 
 
 ## Bundled apps
