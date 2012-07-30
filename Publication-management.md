@@ -26,3 +26,13 @@ The following steps will install the publication management framework:
 2. Add `"cms.middleware.PublicationMiddleware"` to your `MIDDLEWARE_CLASSES` setting.
 
 
+## Integrating a model with publication management
+
+The simplest way to integrate a model with publication management is to subclass `OnlineBase`. For example:
+
+```python
+from cms.models import OnlineBase
+
+class MyModel(OnlineBase):
+    name = models.CharField(max_length=100)
+``` 
