@@ -16,6 +16,7 @@ it's features on to your current Django projects.
 
 ## Features
 
+* [[Custom page templates]]
 * [[Publication management]]
 * [[Search Engine Optimization]]
 * [[Sitemaps]]
