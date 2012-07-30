@@ -60,7 +60,7 @@ admin.site.register(MyModel, MyModelAdmin)
 
 ## Defining additional publication rules
 
-Beyond a simple checkbox, you can define additional rules that will be used to determin the `published` state of your model.
+Beyond a simple checkbox, you can define additional rules that will be used to determin the *published* state of your model.
 For example, let's add another checkbox field to our model class, and require that both checkboxes are checked for the model to
 be *published*.
 
