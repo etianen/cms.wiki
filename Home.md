@@ -20,9 +20,9 @@ it's features on to your current Django projects.
 * [[Publication management]]
 * [[Search Engine Optimization]]
 * [[Sitemaps]]
-* [[Permalinks]]
 * [[HTML processing]]
 * [[Pagination]]
+* [[Permalinks]]
 
 
 ## Reference
