@@ -36,3 +36,9 @@ from cms.models import OnlineBase
 class MyModel(OnlineBase):
     name = models.CharField(max_length=100)
 ``` 
+
+This model will have an additional `BooleanField` called `is_online`, which is `True` by default. If `False`, then the model
+will be placed in an *unpublished* state.
+
+To integrate this model with the admin preview functionality, be sure to register it with a subclass of `OnlineBaseAdmin` like so:
+
