@@ -15,10 +15,10 @@ The following steps will install the SEO framework:
 2. Add the following template tags to the `<head>` section of your page templates.
 
 ```html
+{% load pages %}
 <meta name="keywords" content="{% block meta_keywords %}{% meta_keywords %}{% endblock %}">
 <meta name="description" content="{% block meta_description %}{% meta_description %}{% endblock %}">
 <meta name="robots" content="{% block meta_robots %}{% meta_robots %}{% endblock %}">
-
 <title>{% block title %}{% title %}{% endblock %}</title>
 ```
 
