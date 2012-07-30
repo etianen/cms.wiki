@@ -35,8 +35,7 @@ from cms.models import OnlineBase
 
 class MyModel(OnlineBase):
     name = models.CharField(max_length=100)
-    
-``` 
+```
 
 This model will have an additional `BooleanField` called `is_online`, which is `True` by default. If `False`, then the model
 will be placed in an *unpublished* state.
@@ -78,8 +77,7 @@ class MyModel(OnlineBase):
     objects = MyModelManager()
     name = models.CharField(max_length=100)
     is_really_published = models.BooleanField(default=True)
-    
-``` 
+```
 
 
 ## Defining publication rules from scratch
@@ -98,5 +96,4 @@ class MyModelManager(PublishedBaseManager):
 class MyModel(PublishedBase):
     objects = MyModelManager()
     name = models.CharField(max_length=100)
-    
 ```
