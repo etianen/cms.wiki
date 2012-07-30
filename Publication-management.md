@@ -42,3 +42,17 @@ will be placed in an *unpublished* state.
 
 To integrate this model with the admin preview functionality, be sure to register it with a subclass of `OnlineBaseAdmin` like so:
 
+```python
+from django.contrib import admin
+from cms.admin import OnlineBaseAdmin
+
+class MyModelAdmin(OnlineBaseAdmin):
+    fieldsets = (
+        (None, {
+            "fields": ("name",),
+        },
+        OnlineBaseAdmin.PUBLICATION_FIELDS,
+    ) 
+    
+admin.site.register(MyModel, MyModelAdmin)
+```
