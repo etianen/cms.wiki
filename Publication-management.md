@@ -73,6 +73,7 @@ class MyModelManager(OnlineBaseManager):
         )
 
 class MyModel(OnlineBase):
+    objects = MyModelManager()
     name = models.CharField(max_length=100)
     is_really_published = models.BooleanField(default=True)
 ``` 
@@ -84,3 +85,8 @@ So far, all our examples have inherited from `OnlineBase`, which provides a simp
 state of your model. If you want to define a custom set of publication rules that don't involve this checkbox, then simply
 derive your model from `PublishedBase` instead:
 
+```python
+from cms.models import PublishedBase, PublishedBaseManager
+
+
+```
