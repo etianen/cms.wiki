@@ -86,5 +86,15 @@ state of your model. If you want to define a custom set of publication rules tha
 derive your model from `PublishedBase` instead:
 
 ```python
+from cms.models import PublishedBase, PublishedBaseManager
 
+class MyModelManager(PublishedBaseManager):
+    def select_publised(queryset):
+        return queryset  # TODO: Custom publication logic here.
+
+class MyModel(PublishedBase):
+    objects = MyModelManager()
+    name = models.CharField(max_length=100)
 ```
+
+Foo
