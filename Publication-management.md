@@ -55,6 +55,7 @@ class MyModelAdmin(OnlineBaseAdmin):
     ) 
     
 admin.site.register(MyModel, MyModelAdmin)
+```
 
 
 ## Defining additional publication rules
@@ -85,6 +86,14 @@ So far, all our examples have inherited from `OnlineBase`, which provides a simp
 state of your model. If you want to define a custom set of publication rules that don't involve this checkbox, then simply
 derive your model from `PublishedBase` instead:
 
+```python
+from cms.models import PublishedBase, PublishedBaseManager
 
+class MyModelManager(PublishedBaseManager):
+    def select_publised(queryset):
+        return queryset  # TODO: Custom publication logic here.
 
-Foo
+class MyModel(PublishedBase):
+    objects = MyModelManager()
+    name = models.CharField(max_length=100)
+```
