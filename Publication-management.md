@@ -86,7 +86,5 @@ state of your model. If you want to define a custom set of publication rules tha
 derive your model from `PublishedBase` instead:
 
 ```python
-from cms.models import PublishedBase, PublishedBaseManager
-
 
 ```
