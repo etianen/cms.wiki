@@ -116,5 +116,5 @@ A basic template file for our `CustomContent` class might look like this (inheri
 
 This template should be saved as `site/customcontent.html`, thus linking it to the `CustomContent` model.
 
-For a description of the `pages` context object and the `html` filter, please check the [[Using pages in your templates]]
+For a description of the `pages` context object and the `html` filter, please check the [[Pages app]]
 and [[HTML processing]] guides.

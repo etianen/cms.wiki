@@ -14,10 +14,9 @@ it's features on to your current Django projects.
 * [[Adding etianen-cms to your existing project]] - A more advanced installation guide.
 
 
-## Features
+## Guides
 
 * [[Custom page templates]]
-* [[Using pages in your templates]]
 * [[Publication management]]
 * [[Search Engine Optimization]]
 * [[Sitemaps]]
