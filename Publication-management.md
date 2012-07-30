@@ -56,3 +56,44 @@ class MyModelAdmin(OnlineBaseAdmin):
     
 admin.site.register(MyModel, MyModelAdmin)
 ```
+
+
+## Defining additional publication rules
+
+Beyond a simple checkbox, you can define additional rules that will be used to determin the `published` state of your model.
+For example, let's add another checkbox field to our model class, and require that both checkboxes are checked for the model to
+be *published*.
+
+```python
+from cms.models import OnlineBase, OnlineBaseManager
+
+class MyModelManager(OnlineBaseManager):
+    def select_publised(queryset):
+        return super(MyModelManager, self).select_published(queryset).filter(
+            is_really_published = True,
+        )
+
+class MyModel(OnlineBase):
+    objects = MyModelManager()
+    name = models.CharField(max_length=100)
+    is_really_published = models.BooleanField(default=True)
+``` 
+
+
+## Defining publication rules from scratch
+
+So far, all our examples have inherited from `OnlineBase`, which provides a simple checkbox field to determine the *published*
+state of your model. If you want to define a custom set of publication rules that don't involve this checkbox, then simply
+derive your model from `PublishedBase` instead:
+
+```python
+from cms.models import PublishedBase, PublishedBaseManager
+
+class MyModelManager(PublishedBaseManager):
+    def select_publised(queryset):
+        return queryset  # TODO: Custom publication logic here.
+
+class MyModel(PublishedBase):
+    objects = MyModelManager()
+    name = models.CharField(max_length=100)
+```
