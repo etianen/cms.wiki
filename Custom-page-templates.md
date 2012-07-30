@@ -1,6 +1,6 @@
 # Custom page templates
 
-The [[default CMS project|Creating a new etianen-cms project]] creates one page template with a single content area called
+The [[default CMS project|Creating a new etianen-cms project]] creates one page template, with a single content area called
 `content_primary`. In etianen-cms, all page templates are represented by Django models. In the default CMS project, you can
 see this under `apps/site/models.py`.
 
@@ -49,13 +49,13 @@ page using the CMS admin.
 
 ## Modifying existing page templates
 
-If you've just created a [[default CMS project|Creating a new etianen-cms project]], and want to modify the built-in template,
-or have an existing project and you need to add or remove template fields, then you can simply edit the model definitions and
-migrate your database to reflect the new Django model.
+If you've just created a [[default CMS project|Creating a new etianen-cms project]] and want to modify the built-in template,
+or have an existing project and you need to add or remove template fields, then you can simply edit the model definitions 
+to reflect the new Django model.
 
 Migrating databases used to be difficult, but thanks to [South](http://south.aeracode.org/) it's now easy. If you've just
 created a [[default CMS project|Creating a new etianen-cms project]], then you'll already have South installed, so you 
-can migrate your model changes to the database by running the following management commands:
+can migrate your model changes by running the following management commands:
 
 ```python
 ./manage.py schemamigration site --auto
@@ -114,7 +114,7 @@ A basic template file for our `CustomContent` class might look like this (inheri
 {% endblock %}
 ```
 
-This template should then be saved as `site/customcontent.html`, thus linking it to the `CustomContent` model.
+This template should be saved as `site/customcontent.html`, thus linking it to the `CustomContent` model.
 
-For a description of the `pages` context object and the `html` filter, please check out [[Using pages in your templates]]
-and [[HTML processing]] respectively.
+For a description of the `pages` context object and the `html` filter, please check the [[Using pages in your templates]]
+and [[HTML processing]] guides.
