@@ -87,7 +87,7 @@ By passing different arguments to the navigation tag, you can render different t
 
 The `section` argument allows you to specify a top-level page to use in the navigation. For example, in the primary navigation
 example above, we add the site homepage to the navigation as the section-level element. Whereas most navigation items will be considered
-active if they partially match the current request path, section-level elements are only active if they *exactly* match
+active if they *partially* match the current request path, section-level elements are only active if they *exactly* match
 the current request path.
 
 
@@ -106,7 +106,7 @@ The generated breadcrumbs trail will be a series of inline links separated by `&
 template by overriding `pages/breadcrumbs.html`.
 
 If you wish to render the current breadcrumb trail, but leave it open for extending with your own generated breadcrumbs (for
-example, to implement a complex [[Page content model]], then pass the `extended` parameter to the template take like so:
+example, to implement a complex [[page content model|Page content models]], then pass the `extended` parameter to the template take like so:
 
 ```html
 {% load pages %}
