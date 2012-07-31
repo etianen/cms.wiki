@@ -17,6 +17,9 @@ class Content(ContentBase):
     )
 ```
 
+Each `Page` instance in your site will have a single page content model associated with it. You can access the content model
+associated with a page instance via `page.content`. For more information, please read the [[Pages app]] guide.
+
 
 ## Creating new page content mdoels
 
