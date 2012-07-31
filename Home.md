@@ -28,10 +28,6 @@ it's features on to your current Django projects.
 ## Reference
 
 * [[Base model classes]]
-* [[Base view classes]]
-* [[Middleware classes]]
-* [[Context processors]]
-* [[Template tags]]
 
 
 ## Bundled apps

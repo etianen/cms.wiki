@@ -32,7 +32,7 @@ Permalinks are used in a few places in etianen-cms. Primarily, they're used by [
 This is important, as it allows the file path on disk to be updated with a new version of file the and avoid breaking
 any existing links to that file.
 
-When you embed rich text content in a template using the `html` [[template filter|Template tags]], then any permalinks will be expanding to their
+When you embed rich text content in a template using the `html` template filter, then any permalinks will be expanded to their
 full version.
 
 
