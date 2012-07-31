@@ -29,7 +29,7 @@ The news app is implemented as a [[page content model|Page content models]]. Onc
 create a news page whenever you add a new page to the site.
 
 Having created one or more news pages, you can then use the CMS admin to create `Article` instances assigned to your news pages.
-Each news page contains one or more articles, and each article belongs to one news page.
+Each news page contains zero or more articles, and each article belongs to exactly one news page.
 
 
 ## Overriding the news templates
