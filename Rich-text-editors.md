@@ -38,7 +38,7 @@ class MyForm(forms.Form):
 The [[default CMS project|Creating a new etianen-cms project]] comes pre-configured with a sensible setup for rich text editors.
 You can customize this for your own purposes by editing the `RICHTEXT_SETTINGS` setting in the `settings/production.py` file.
 
-If you're [[Adding etianen-cms to your existing project]], then you can use the [base CMS settings file](https://github.com/etianen/cms/blob/master/src/cms/project_template/project_name/settings/production.py) as a reference for
+If you're [[Adding etianen-cms to your existing project]], then you can use the [default CMS settings file](https://github.com/etianen/cms/blob/master/src/cms/project_template/project_name/settings/production.py) as a reference for
 the recommended rich text settings.
 
 You can replace the default richtext settings on a per-field basis by setting the `richtext_settings` parameter on the `HtmlWidget`.
@@ -72,7 +72,7 @@ A full guide to available TinyMCE settings can be found [here](http://www.tinymc
 
 ## Using rich text in your templates.
 
-etianen-cms provides a HTML processor as a Django template filter that helps clean up richtext editor output for
+etianen-cms provides a HTML processor as a Django template filter that helps clean up rich text editor output for
 embedding in your templates. You use it like this:
 
 ```html
