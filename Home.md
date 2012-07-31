@@ -16,7 +16,7 @@ it's features on to your current Django projects.
 
 ## Guides
 
-* [[Custom page templates]]
+* [[Page content models]]
 * [[Publication management]]
 * [[Search Engine Optimization]]
 * [[Sitemaps]]

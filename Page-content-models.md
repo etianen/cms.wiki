@@ -1,10 +1,9 @@
-# Custom page templates
+# Page content models
 
-The [[default CMS project|Creating a new etianen-cms project]] creates one page template, with a single content area called
-`content_primary`. In etianen-cms, all page templates are represented by Django models. In the default CMS project, you can
-see this under `apps/site/models.py`.
+In etianen-cms, all page templates are represented by Django models. These are known as *page content models*.
 
-Here's a minimalist page template model that you can use in your project:
+The [[default CMS project|Creating a new etianen-cms project]] creates one page content model, with a single content area called
+`content_primary`.  In the default CMS project, you find this under `apps/site/models.py`.
 
 ```python
 from cms.models import HtmlField
@@ -22,7 +21,7 @@ class Content(ContentBase):
 ## Creating new page templates
 
 
-You can create another page template by defining another model. Here's a different page template with two content areas and
+You can create another page content model by defining another model. Here's a different model with two content areas and
 a tagline.
 
 ```python
@@ -43,15 +42,14 @@ class CustomContent(ContentBase):
     )
 ```
 
-Now that you've added a new page template to your project, you'll be given the option to use it when you create a new
+Now that you've added a new page content model to your project, you'll be given the option to use it when you create a new
 page using the CMS admin.
 
 
 ## Modifying existing page templates
 
-If you've just created a [[default CMS project|Creating a new etianen-cms project]] and want to modify the built-in template,
-or have an existing project and you need to add or remove template fields, then you can simply edit the model definitions 
-to reflect the new Django model.
+If you've just created a [[default CMS project|Creating a new etianen-cms project]] and want to modify the built-in page content model,
+or have an existing project and you need to add or remove fields, then you can simply edit the model definitions in your code.
 
 Migrating databases used to be difficult, but thanks to [South](http://south.aeracode.org/) it's now easy. If you've just
 created a [[default CMS project|Creating a new etianen-cms project]], then you'll already have South installed, so you 
@@ -67,9 +65,9 @@ If you don't know how South works, then it's well worth heading down to their si
 
 ## Defining HTML templates
 
-It's not enough to simply create new page template models - you'll also want to create some custom HTML layouts to be used by these templates.
+It's not enough to simply create new page content models - you'll also want to create some custom HTML layouts to be used by these templates.
 
-When a page template model is rendered, it looks for Django template files in the following order:
+When a page content model is rendered, it looks for Django template files in the following order:
 
 ```python
 (
@@ -92,7 +90,7 @@ For example, a model named `CustomContent` in the `site` app would try to render
 
 ## A basic HTML template
 
-A basic template file for our `CustomContent` class might look like this (inheriting from a default CMS `base.html` file):
+A basic template file for our `CustomContent` model might look like this (inheriting from a default CMS `base.html` file):
 
 ```html
 {% extends "base.html" %}
@@ -127,7 +125,7 @@ which further customize their behaviour.
 
 *   **icon** - A 64x64 pixel PNG used to represent the content model in the CMS admin.
 *   **classifier** - A label used to categorise this content model in the CMS admin.
-*   **urlconf** - The name of a custom urlconf to use when dispatching requests to this content type.
+*   **urlconf** - The name of a custom urlconf to use when dispatching requests to this content model.
 *   **fieldsets** - An admin fieldset definition for the fields in this content model.
 *   **robots_index** - A boolean flag indicating whether pages of this type should appear in search results and sitemaps.
 
