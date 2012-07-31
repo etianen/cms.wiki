@@ -36,3 +36,4 @@ it's features on to your current Django projects.
 * [[Pages app]]
 * [[Media app]]
 * [[Links app]]
+* [[News app]]
