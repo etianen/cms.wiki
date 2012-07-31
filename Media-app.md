@@ -26,7 +26,7 @@ embedding links or images.
 
 To encourage media re-use within your site, it can be useful to avoid using raw `FileField` and `ImageField` properties
 on your model, and instead link to files and images stored by the media app. Two custom Django models fields are
-available in the media app for this purpose:
+provided by the media app for this purpose:
 
 ```python
 from cms.apps.media import ImageRefField, FileRefField
