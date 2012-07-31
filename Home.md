@@ -20,7 +20,7 @@ it's features on to your current Django projects.
 * [[Publication management]]
 * [[Search Engine Optimization]]
 * [[Sitemaps]]
-* [[HTML processing]]
+* [[Rich text editors]]
 * [[Pagination]]
 * [[Permalinks]]
 
@@ -29,6 +29,9 @@ it's features on to your current Django projects.
 
 * [[Base model classes]]
 * [[Base view classes]]
+* [[Middleware]]
+* [[Context processors]]
+* [[Template tags]]
 
 
 ## Bundled apps

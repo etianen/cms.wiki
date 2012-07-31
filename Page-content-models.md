@@ -42,7 +42,7 @@ class CustomContent(ContentBase):
 ```
 
 Now that you've added a new page content model to your project, you'll be given the option to use it when you create a new
-page using the CMS admin.
+page using the CMS admin. For more information about `HtmlField`, please see the [[Rich text editors]] guide.
 
 
 ## Modifying existing page content models
@@ -114,7 +114,7 @@ A basic template file for our `CustomContent` model might look like this (inheri
 This template should be saved as `site/customcontent.html`, thus linking it to the `CustomContent` model.
 
 For a description of the `pages` context object and the `html` filter, please check the [[Pages app]]
-and [[HTML processing]] guides.
+and [[Rich text editors]] guides.
 
 
 ## Advanced page content customization
