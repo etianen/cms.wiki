@@ -43,6 +43,6 @@ class MyModel(models.Model):
     )
 ```
 
-CMS admin users will be able to link any previously uploaded files and images into `FileRefField` and `ImageRefField`
+CMS admin users will be able to link previously uploaded files and images into `FileRefField` and `ImageRefField`
 properties, allowing files and images to be re-used between models. They can also upload new files and images directly into
 these fields if there's nothing in the media database that currently matches their needs.
