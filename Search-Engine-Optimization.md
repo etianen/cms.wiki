@@ -109,4 +109,4 @@ For reference, the context variables used are as follows:
 *   **robots_index** - A boolean flag indicating whether INDEX should be set in the `<meta name="robots">` tag.
 *   **robots_archive** - A boolean flag indicating whether ARCHIVE should be set in the `<meta name="robots">` tag.
 *   **robots_follow** - A boolean flag indicating whether FOLLOW should be set in the `<meta name="robots">` tag. 
-*   **header** - The intended content of the page content `<h1>` tag. Use of this is optional.
+*   **header** - The intended content of the page content `<h1>` tag. Use of this is optional and at the discretion of the template writer.
