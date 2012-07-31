@@ -23,8 +23,8 @@ The following steps will install the pages app:
 
 ## How it works
 
-Each page in your site hierarchy is represented by a `Page` model instance and an associated [[page content model|Page content models]].
-The `Page` model represents the position of the page in the hierarchy and it's SEO information. The page content model
+Each page in your site hierarchy is represented by a `Page` instance and an associated [[page content model|Page content models]].
+The `Page` model represents the position of the page in the site hierarchy, while the page content model
 represents everything that would typically be rendered as part of the page template. Thus, you can define as many
 page content models as you need to represent the various templates in your site, using the complete flexibility of the Django
 ORM system to define the fields you need. You can access the content model associated with a page via `page.content`. For more
