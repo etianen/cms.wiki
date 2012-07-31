@@ -129,7 +129,7 @@ which further customize their behaviour.
 *   **fieldsets** - An admin fieldset definition for the fields in this content model.
 *   **robots_index** - A boolean flag indicating whether pages of this type should appear in search results and sitemaps.
 
-An example of how to use these parameters is shown below. This content model is defined in the bundled [[Links app]].
+An example of how to use these parameters is shown below. This page content model is defined in the bundled [[Links app]].
 
 ```python
 class Link(ContentBase):
