@@ -1,7 +1,7 @@
 # Rich text editors
 
-Rich text editors (WYSIWYG editors) are one of the mainstay of CMS admin systems, and also the bane of website developers and
-designers alike. etianen-cms comes bundled with the popular TinyMCE editor, pre-configured to encourage semantic markup
+Rich text editors (WYSIWYG editors) are a mainstay of CMS admin systems, and the bane of website developers and
+designers alike. etianen-cms comes bundled with the popular [TinyMCE editor](http://www.tinymce.com/), pre-configured to encourage semantic markup
 and limit the damage that untrained content editors can wreak on your site.
 
 
