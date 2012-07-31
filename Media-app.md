@@ -37,7 +37,10 @@ class MyModel(models.Model):
     image = ImageRefField()
     
     # An optional file.
-    file = FileRefField()
+    file = FileRefField(
+        blank = True,
+        null = True,
+    )
 ```
 
 CMS admin users will be able to link any previously uploaded files and images into `FileRefField` and `ImageRefField`
