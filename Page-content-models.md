@@ -21,8 +21,8 @@ class Content(ContentBase):
 ## Creating new page templates
 
 
-You can create another page content model by defining another model. Here's a different model with two content areas and
-a tagline.
+You can create another page content model by defining another model. Here's a different page content model with two
+content areas and a tagline.
 
 ```python
 class CustomContent(ContentBase):
