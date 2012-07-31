@@ -22,7 +22,7 @@ an integrated model's admin.
 
 The following steps will install the publication management framework:
 
-1. Add `"cms.core"` to your `INSTALLED_APPS` settings.
+1. Install the [[CMS core app]].
 2. Add `"cms.middleware.PublicationMiddleware"` to your `MIDDLEWARE_CLASSES` setting.
 
 

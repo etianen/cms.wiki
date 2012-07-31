@@ -11,6 +11,7 @@ the other built-in apps, as well as providing the functionality that allows the 
 The following steps will install the core cms app:
 
 1. Add `"cms.core"` to your `INSTALLED_APPS` settings.
+2. Add `"cms.apps.pages.context_processors.pages"` to your `TEMPLATE_CONTEXT_PROCESSORS` setting.
 
 
 ## CMS features

@@ -5,6 +5,15 @@ designers alike. etianen-cms comes bundled with the popular [TinyMCE editor](htt
 and limit the damage that untrained content editors can wreak on your site.
 
 
+## Installing the rich text editors
+
+**Note:** If you create a [[default CMS project|Creating a new etianen-cms project]], then this will be installed for you.
+
+The following steps will install the sitemaps framework:
+
+1. Install the [[CMS core app]].
+
+
 ## Using rich text editors with models
 
 You can add rich text fields to your models by using the handy `cms.models.HtmlField`.

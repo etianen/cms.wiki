@@ -12,7 +12,7 @@ Django already comes with a sitemaps framework. The etianen-cms framework simply
 
 The following steps will install the sitemaps framework:
 
-1. Add `"cms.core"` to your `INSTALLED_APPS` settings.
+1. Install the [[CMS core app]].
 2. Add the following lines to your root urlconf.
 
 ```python

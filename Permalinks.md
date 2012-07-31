@@ -13,7 +13,7 @@ etianen-cms includes a framework for generating permalinks to models, and expend
 
 The following steps will install the permalinks framework:
 
-1. Add `"cms.core"` to your `INSTALLED_APPS` settings.
+1. Install the [[CMS core app]].
 2. Add the following lines to your root urlconf.
 
 ```python

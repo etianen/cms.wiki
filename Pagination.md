@@ -11,7 +11,7 @@ Django already comes with a pagination framework. The etianen-cms helpers simply
 
 The following steps will install the sitemaps framework:
 
-1. Add `"cms.core"` to your `INSTALLED_APPS` settings.
+1. Install the [[CMS core app]].
 
 
 ## Paginating models in your templates
