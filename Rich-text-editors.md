@@ -70,6 +70,13 @@ RICHTEXT_SETTINGS = {
 A full guide to available TinyMCE settings can be found [here](http://www.tinymce.com/wiki.php/Configuration).
 
 
+## File browser and image browser support
+
+If you have installed the bundled [[Media app]], then the richtext editors will be configured to use this as a file and
+image browser implementation when embedding links and images. Look for the small browse button next to the URL field when
+embedding links or images.
+
+
 ## Using rich text in your templates.
 
 etianen-cms provides a HTML processor as a Django template filter that helps clean up rich text editor output for
