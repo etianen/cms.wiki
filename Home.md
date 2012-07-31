@@ -29,7 +29,7 @@ it's features on to your current Django projects.
 
 * [[Base model classes]]
 * [[Base view classes]]
-* [[Middleware]]
+* [[Middleware classes]]
 * [[Context processors]]
 * [[Template tags]]
 
