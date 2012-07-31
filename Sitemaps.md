@@ -3,7 +3,7 @@
 Generating Google sitemap XML files is useful for helping search engines to find pages that would be otherwise inaccessible
 within your site.
 
-Django already comes with a sitemaps framework. The etianen-cms framework simple adds a few shortcuts and conventions to this.
+Django already comes with a sitemaps framework. The etianen-cms framework simply adds a few shortcuts and conventions to this.
 
 
 ## Installing the sitemaps framework
