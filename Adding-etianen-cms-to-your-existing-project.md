@@ -1,6 +1,6 @@
 # Adding etianen-cms to your existing project
 
-etianen-cms is designed to be moduler, so you can choose which parts of it to add to your existing project. If you
+etianen-cms is designed to be modular, so you can choose which parts of it to add to your existing project. If you
 don't have an existing project, then please read the the [[Creating a new etianen-cms project]] guide instead.
 
 Installing etianen-cms is a multi-stage process, and varies depending on which parts you wish to install. As such,
