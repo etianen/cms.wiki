@@ -79,9 +79,6 @@ You can render site navigation using the `navigation` template tag:
 </nav>
 ```
 
-The generated navigation list will be a `<ul>` containing links. A link which represents an active navigation entry will
-have the CSS class `here` appended. You can modify the navigation template by overriding `pages/navigation.html`.
-
 By passing different arguments to the navigation tag, you can render different types of navigation. For example, if you pass
 `pages.section.navigation` to the tag, you'll render secondary navigation.
 
@@ -89,6 +86,16 @@ The `section` argument allows you to specify a top-level page to use in the navi
 example above, we add the site homepage to the navigation as the section-level element. Whereas most navigation items will be considered
 active if they *partially* match the current request path, section-level elements are only active if they *exactly* match
 the current request path.
+
+The generated navigation list will be a `<ul>` containing links. A link which represents an active navigation entry will
+have the CSS class `here` appended. You can modify the navigation template by overriding `pages/navigation.html`. For complete
+flexibility, you can use the `get_navigation` assignment tag to assign the list of navigation entries to a context variable to
+render manually. Each navigation entry contains the following fields:
+
+*   **title** - The title of the nav entry.
+*   **url** - The URL of the nav entry.
+*   **here** - A boolean flag representing whether the nav entry is active.
+*   **page** - The `Page` instance corresponding to the nav entry.
 
 
 ### Rendering page breadcrumbs
