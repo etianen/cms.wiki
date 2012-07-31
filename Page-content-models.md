@@ -18,8 +18,7 @@ class Content(ContentBase):
 ```
 
 
-## Creating new page templates
-
+## Creating new page content mdoels
 
 You can create another page content model by defining another model. Here's a different page content model with two
 content areas and a tagline.
@@ -46,7 +45,7 @@ Now that you've added a new page content model to your project, you'll be given 
 page using the CMS admin.
 
 
-## Modifying existing page templates
+## Modifying existing page content models
 
 If you've just created a [[default CMS project|Creating a new etianen-cms project]] and want to modify the built-in page content model,
 or have an existing project and you need to add or remove fields, then you can simply edit the model definitions in your code.
