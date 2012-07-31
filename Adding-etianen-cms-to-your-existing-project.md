@@ -20,7 +20,7 @@ the installion guide has been split over several different wiki pages, listed be
 *   Install the [[Permalinks]] feature.
 *   Install the [[Search Engine Optimization]] feature.
 *   Install the [[Rich text editors]] feature.
-*   Install the [[Pagination]] feature.
+*   Install the [[Pagination]] helpers.
 
 
 ## Optional bundled apps
