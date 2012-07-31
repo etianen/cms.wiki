@@ -25,10 +25,9 @@ the installion guide has been split over several different wiki pages, listed be
 
 ## Optional bundled apps
 
-* [[CMS core app]]
 * [[Pages app]]
 * [[Media app]]
-* [[Links app]]
+* [[Links app]] 
 * [[News app]]
 
 
