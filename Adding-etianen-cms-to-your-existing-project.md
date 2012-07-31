@@ -37,5 +37,5 @@ the installion guide has been split over several different wiki pages, listed be
 *   [django-reversion](https://github.com/etianen/django-reversion) - Version control and rollback
 *   [django-usertools](https://github.com/etianen/django-usertools) - User management extensions
 *   [django-historylinks](https://github.com/etianen/django-historylinks) - Automatic 301 redirects
-*   [django-watson] - Full text multi-table search
+*   [django-watson](https://github.com/etianen/django-watson) - Full text multi-table search
 *   [South](http://south.aeracode.org/) - Database migrations
