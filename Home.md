@@ -21,8 +21,8 @@ it's features on to your current Django projects.
 * [[Search Engine Optimization]]
 * [[Sitemaps]]
 * [[Rich text editors]]
-* [[Pagination]]
 * [[Permalinks]]
+* [[Pagination]]
 
 
 ## Reference
