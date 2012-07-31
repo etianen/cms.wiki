@@ -118,3 +118,38 @@ This template should be saved as `site/customcontent.html`, thus linking it to t
 
 For a description of the `pages` context object and the `html` filter, please check the [[Pages app]]
 and [[HTML processing]] guides.
+
+
+## Advanced page content customization
+
+As well as using page content models to represent custom templates, you can declare additional class attributes
+which further customize their behaviour.
+
+*   **icon** - A 64x64 pixel PNG used to represent the content model in the CMS admin.
+*   **classifier** - A label used to categorise this content model in the CMS admin.
+*   **urlconf** - The name of a custom urlconf to use when dispatching requests to this content type.
+*   **fieldsets** - An admin fieldset definition for the fields in this content model.
+*   **robots_index** - A boolean flag indicating whether pages of this type should appear in search results and sitemaps.
+
+An example of how to use these parameters is shown below. This content model is defined in the bundled [[Links app]].
+
+```python
+class Link(ContentBase):
+    
+    """A redirect to another URL."""
+    
+    classifier = "utilities"
+    
+    icon = "links/img/link.png"
+    
+    urlconf = "cms.apps.links.urls"
+    
+    robots_index = False
+    
+    link_url = LinkField(
+        "link URL",
+        help_text = "The URL where the user will be redirected.",
+    )
+```
+
+
