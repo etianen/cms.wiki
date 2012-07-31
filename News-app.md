@@ -49,7 +49,7 @@ template tag:
 {% article_latest_list limit=5 %}
 ```
 
-By default, the `article_latest_list` tag will render articles taken from the first blog you created for your site. If
+By default, the `article_latest_list` tag will render articles taken from the first blog you create for your site. If
 your site has multiple blogs, then you can specify the blog you wish to render by passing the blog's page id to `page` param:
 
 ```html
