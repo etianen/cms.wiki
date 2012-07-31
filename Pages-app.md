@@ -30,8 +30,8 @@ page content models as you need to represent the various templates in your site,
 ORM system to define the fields you need. You can access the content model associated with a page via `page.content`. For more
 information, please read the [[Page content models]] guide.
 
-The pages app work alongside your standard Django urlconf. Any request that doesn't match an entry in the urlconf is caught by
-the pages app, and matched against the page hierarchy. If a page matches `exactly`, then that page's content model is used
+The pages app works alongside your standard Django urlconf. Any request that doesn't match an entry in the urlconf is caught by
+the pages app, and matched against the page hierarchy. If a page matches *exactly*, then that page's content model is used
 to render the page. Otherwise, the 404 error is allowed to propagate and trigger the standard Django error mechanisms.
 
 Even if the incoming request matches an entry in the urlconf, the pages app can still attempts to match the request path
