@@ -131,25 +131,4 @@ which further customize their behaviour.
 *   **fieldsets** - An admin fieldset definition for the fields in this content model.
 *   **robots_index** - A boolean flag indicating whether pages of this type should appear in search results and sitemaps.
 
-An example of how to use these parameters is shown below. This page content model is defined in the bundled [[Links app]].
-
-```python
-class Link(ContentBase):
-    
-    """A redirect to another URL."""
-    
-    classifier = "utilities"
-    
-    icon = "links/img/link.png"
-    
-    urlconf = "cms.apps.links.urls"
-    
-    robots_index = False
-    
-    link_url = LinkField(
-        "link URL",
-        help_text = "The URL where the user will be redirected.",
-    )
-```
-
-
+An example of how to use these parameters can be seen in the [models.py file for the Links app](https://github.com/etianen/cms/blob/master/src/cms/apps/links/models.py).
