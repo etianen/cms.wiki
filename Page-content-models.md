@@ -18,7 +18,7 @@ class Content(ContentBase):
 ```
 
 
-## Creating new page content mdoels
+## Creating new page content mdoels
 
 You can create another page content model by defining another model. Here's a different page content model with two
 content areas and a tagline.
