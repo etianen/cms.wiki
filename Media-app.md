@@ -17,7 +17,7 @@ The following steps will install the media app:
 
 ## Using the media app in rich text editors
 
-By installing the media app the [[Rich text editors]] will be configured to use it as a file and
+By installing the media app, [[Rich text editors]] will be configured to use it as a file and
 image browser implementation when embedding links and images. Look for the small browse button next to the URL field when
 embedding links or images.
 
