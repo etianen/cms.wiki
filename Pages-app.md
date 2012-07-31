@@ -55,9 +55,9 @@ contains the following properties:
 *   **section** - The top-level page in the breadcrumbs. i.e. `{{pages.breadcrumbs.1}}`, or `None`.
 *   **subsection** - The second-level page in the breadcrumbs. i.e. `{{pages.breadcrumbs.2}}`, or `None`.
 *   **current** - The page which best matches the request URL.
-*   **is_exact** - Whether the *current* page exactly matches the request path. If `False`, then the request path will contain a suffix that could not be matched to any particular page.  
+*   **is_exact** - Whether the *current* page exactly matches the request path. If `False`, then the request path contains a suffix that could not be matched to the page.  
 
-For example, to render the primary content of the current page in your templates, use the following code snipper:
+For example, to render the primary content of the current page in your templates, use the following code snippet:
 
 ```html
 <div>
@@ -71,7 +71,7 @@ For more information about the `html` filter, please see the [[Rich text editors
 ## Uses pages in your views
 
 You can access the same `pages` context variable that's used in templates in any of your view code. Simply access `request.pages`
-and you're good to go.
+and you're good to go!
 
 ```python
 def some_view(request):
