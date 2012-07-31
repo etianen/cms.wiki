@@ -132,3 +132,5 @@ which further customize their behaviour.
 *   **robots_index** - A boolean flag indicating whether pages of this type should appear in search results and sitemaps.
 
 An example of how to use these parameters can be seen in the [models.py file for the Links app](https://github.com/etianen/cms/blob/master/src/cms/apps/links/models.py).
+
+For a really complex example of how to implement a page content model, check out the [code for the bundled news app](https://github.com/etianen/cms/tree/master/src/cms/apps/news).
