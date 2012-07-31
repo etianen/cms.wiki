@@ -1,7 +1,7 @@
 # Permalinks
 
 The URLs of models can change from time to time, either because you've changed your `urls.py` definition, or
-and editor has saved changes to the model that influence it's URL. Because of this, it's useful to have a way of
+a human has saved changes to the model that influence it's URL. Because of this, it's useful to have a way of
 referring to a model via a URL that will never change during it's lifetime. These are called *permalinks*.
 
 etianen-cms includes a framework for generating permalinks to models, and expending them on demand in your templates.
