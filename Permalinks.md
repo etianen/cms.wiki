@@ -69,4 +69,7 @@ You can use permalinks in your Django templates via the following filters:
 
 {# Output a permalink for the given model. #}
 {{my_model|permalink}}
+
+{# Output a full permalink, including protocol and domain #}
+{% permalink_absolute my_model %}
 ```
