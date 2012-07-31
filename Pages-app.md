@@ -35,7 +35,7 @@ the pages app, and matched against the page hierarchy. If a page matches *exactl
 to render the page. Otherwise, the 404 error is allowed to propagate and trigger the standard Django error mechanisms.
 
 Even if the incoming request matches an entry in the urlconf, the pages app still attempts to match the request path
-against the pages hierarchy, although the matched page may no longer match the path *exactly*. This allows you to use
+against the site hierarchy, although the matched page may no longer match the path *exactly*. This allows you to use
 the pages app to generate site navigation and breadcrumbs, and to highlight the user's location within this hierarchy.
 
 A more advanced use would be to create `Page` instances that correspond exactly to entries in your urlconf, and use fields in the
