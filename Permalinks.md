@@ -29,17 +29,17 @@ Permalinks are used in a few places in etianen-cms. Primarily, they're used by [
 *   When you embed a file link using the file browser, a *permalink* is embedded rather than a direct link to that file.
 *   When you embed an image using the image browser, a *permalink* is embedded rather than a direct link to that image.
 
-This is important, as it allows the file path on disk to be updated with a new version of the and avoid breaking existing links
-to that file.
+This is important, as it allows the file path on disk to be updated with a new version of file the and avoid breaking
+any existing links to that file.
 
-When you embed rich text content in a template using the `|html` template filter, then any permalinks will be expanding to their
+When you embed rich text content in a template using the `html` template filter, then any permalinks will be expanding to their
 full version.
 
 
 ## What happens when a user visits a permalink?
 
 If a user visits a permalink directly, their browser will be instantly redirected to the expanded version of the permalink. However,
-this is rarely the case, since etianen-cms works to expand all permalinks before they're shown to the frontend users.
+this is rarely the case, since etianen-cms works to expand all permalinks before they're shown to frontend users.
 
 
 ## Using permalinks in your python code
