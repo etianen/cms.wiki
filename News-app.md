@@ -54,7 +54,7 @@ your site has multiple blogs, then you can specify the blog you wish to render b
 
 ```html
 {% load news %}
-{% article_latest_list 2 %}  {# Blog page id is assumed to be 5 %}
+{% article_latest_list 7 %}  {# Blog page id is assumed to be 7 %}
 ```
 
 You can modify the mini news feed template by overriding `news/includes/article_latest_list.html`. For complete flexibility, you
