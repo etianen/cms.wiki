@@ -68,6 +68,56 @@ For example, to render the primary content of the current page in your templates
 For more information about the `html` filter, please see the [[Rich text editors]] guide.
 
 
+### Rendering site navigation
+
+You can render site navigation using the `navigation` template tag:
+
+```html
+{% load pages %}
+<nav>
+    {% navigation pages.homepage.navigation section=pages.homepage %}
+</nav>
+```
+
+The generated navigation list will be a `<ul>` containing links. A link which represents an active navigation entry will
+have the CSS class `here` appended. You can modify the navigation template by overriding `pages/navigation.html`.
+
+By passing different arguments to the navigation tag, you can render different types of navigation. For example, if you pass
+`pages.section.navigation` to the tag, you'll render secondary navigation.
+
+The `section` argument allows you to specify a top-level page to use in the navigation. For example, in the primary navigation
+example above, we add the site homepage to the navigation as the section-level element. Whereas most navigation items will be considered
+active if they partially match the current request path, section-level elements are only active if they *exactly* match
+the current request path.
+
+
+### Rendering page breadcrumbs
+
+You can render the current breadcrumb trail using the `breadcrumbs` template tag:
+
+```html
+{% load pages %}
+<nav>
+    {% breadcrumbs %}
+</nav>
+```
+
+The generated breadcrumbs trail will be a series of inline links separated by `&rsaquo;` entities. You can modify the breadcrumbs
+template by overriding `pages/breadcrumbs.html`.
+
+If you wish to render the current breadcrumb trail, but leave it open for extending with your own generated breadcrumbs (for
+example, to implement a complex [[Page content model]], then pass the `extended` parameter to the template take like so:
+
+```html
+{% load pages %}
+<nav>
+    {% breadcrumbs extended=1 %}
+    <a href="/some/url/">Foo</a> &rsaquo;
+    Bar
+</nav>
+```
+
+
 ## Uses pages in your views
 
 You can access the same `pages` context variable that's used in templates in any of your view code. Simply access `request.pages`
