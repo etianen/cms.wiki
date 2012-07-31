@@ -13,7 +13,7 @@ when needed.
 The following steps will install the links app:
 
 1. Install the [[Pages app]].
-2. App `"cms.apps.links"` to your `INSTALLED_APPS` setting.
+2. Add `"cms.apps.links"` to your `INSTALLED_APPS` setting.
 
 
 ## Using the links app
