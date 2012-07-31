@@ -1,7 +1,7 @@
 # News app
 
 The bundled news application adds a simple blogging engine to your site. Since each blog is implemented as a
-[[Page content model]], you can add as many blogs as you want to your site, each on it's own URL.
+[[page content model|Page content models]], you can add as many blogs as you want to your site, each on it's own URL.
 
 **Features**:
 
