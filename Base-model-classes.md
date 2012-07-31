@@ -9,9 +9,9 @@ Each of the models below describes it's characteristics as follows:
 
 *   **Publication rules** - the logic that determines it's publication under the [[publication framework|Publication management]]
 *   **Search adapter** - the search adapter that should be used when registering descendents of this class with [django-watson](https://github.com/etianen/django-watson).
-*   **Sitemap adapter** - the sitemap that should be used when registering descendents of this class with the [[sitemaps framework|Sitemaps]]. This is only relevant if you wish to subclass the sitemap class with your own logic, since etianen-cms knows how to choose the correct sitemap adapter for it's built-in base models.
-*   **Admin class** - the Django admin class that should be subclasses when registering this model with the Django admin.
-*   **View class** - the [[generic view|Base view classes]] that should be used to display this model.
+*   **Sitemap adapter** - the sitemap class that should be used when registering descendents of this class with the [[sitemaps framework|Sitemaps]]. This is only relevant if you wish to subclass the sitemap with your own logic, since etianen-cms knows how to choose the correct sitemap adapter for decendants of it's built-in base models.
+*   **Admin class** - the Django admin class that should be subclassed when registering this model with the Django admin.
+*   **View class** - the [[generic view class|Base view classes]] that should be used to display this model.
 
 
 ## PublishedBase
@@ -57,9 +57,9 @@ for many applications.
 
 *   **Publication rules** - as for `OnlineBase`.
 *   **Search adapter** - `cms.models.PageBaseSearchAdapter`
-*   **Sitemap adapter** - `cms.sitemaps.SearchMetaBaseSitemap`
+*   **Sitemap adapter** - `cms.sitemaps.PageBaseSitemap`
 *   **Admin class** - `cms.admin.PageBaseAdmin`
-*   **View class** - `cms.views.SearchMetaDetailView`
+*   **View class** - `cms.views.PageDetailView`
 
 This class adds the following useful fields to `SearchMetaBase` with the following intents:
 
