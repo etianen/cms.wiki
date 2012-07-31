@@ -40,13 +40,13 @@ the pages app to generate site navigation and breadcrumbs, and to highlight the 
 
 A more advanced use would be to create `Page` instances that correspond exactly to entries in your urlconf, and use fields in the
 page content model to supply text to content areas in the template. This hybrid approach allows you to avoid hardcoding content
-areas in your templates, but should be used with caution as changing a `Page`s `url_title` would lead the the urlconf entry
+areas in your templates, but should be used with caution as changing a page's `url_title` would lead the the urlconf entry
 becomming uncoupled from it's intended `Page` instance.
 
 
 ## Using pages in your templates
 
-Pages adds `pages` context variable to all your templates that allows you to access the page hierarchy. This context variable
+Pages adds a `pages` context variable to all your templates that allows you to access the page hierarchy. This context variable
 contains the following properties:
 
 *   **homepage** - The site homepage.
