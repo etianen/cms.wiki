@@ -4,8 +4,8 @@ etianen-cms provides a collection of Django extensions that add content-manageme
 While getting to know etianen-cms, it's recommended that you follow the [[Creating a new etianen-cms project]] guide, which
 also functions as a beginners tutorial.
 
-Once you're more familier, the [[Adding etianen-cms to your existing project]] guide will allow you to bolt
-it's features on to your current Django projects.
+Once you're more familiar, the [[Adding etianen-cms to your existing project]] guide will allow you to bolt
+its features on to your current Django projects.
 
 
 ## Start here
