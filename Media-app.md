@@ -29,7 +29,7 @@ on your model, and instead link to files and images stored by the media app. Two
 provided by the media app for this purpose:
 
 ```python
-from cms.apps.media import ImageRefField, FileRefField
+from cms.apps.media.models import ImageRefField, FileRefField
 
 class MyModel(models.Model):
 
