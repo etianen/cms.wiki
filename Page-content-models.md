@@ -21,7 +21,7 @@ Each `Page` instance in your site will have a single page content model associat
 associated with a page instance via `page.content`. For more information, please read the [[Pages app]] guide.
 
 
-## Creating new page content mdoels
+## Creating new page content models
 
 You can create another page content model by defining another model. Here's a different page content model with two
 content areas and a tagline.
