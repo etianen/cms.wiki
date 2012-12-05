@@ -47,6 +47,18 @@ class CustomContent(ContentBase):
 Now that you've added a new page content model to your project, you'll be given the option to use it when you create a new
 page using the CMS admin. For more information about `HtmlField`, please see the [[Rich text editors]] guide.
 
+Page content models support ManyToManyFields, with filter_horizontal as an optional extra. Here's a content model with a ManyToManyField.
+
+```python
+class CustomContent(ContentBase):
+    
+    promotions = models.ManyToManyField(
+        Promotion
+    )
+
+    filter_horizontal = ("promotions",)
+```
+
 
 ## Modifying existing page content models
 
