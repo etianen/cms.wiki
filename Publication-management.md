@@ -90,7 +90,7 @@ derive your model from `PublishedBase` instead:
 from cms.models import PublishedBase, PublishedBaseManager
 
 class MyModelManager(PublishedBaseManager):
-    def select_publised(queryset):
+    def select_published(queryset):
         return queryset  # TODO: Custom publication logic here.
 
 class MyModel(PublishedBase):
