@@ -68,7 +68,7 @@ be *published*.
 from cms.models import OnlineBase, OnlineBaseManager
 
 class MyModelManager(OnlineBaseManager):
-    def select_published(queryset):
+    def select_published(self, queryset):
         return super(MyModelManager, self).select_published(queryset).filter(
             is_really_published = True,
         )
@@ -90,7 +90,7 @@ derive your model from `PublishedBase` instead:
 from cms.models import PublishedBase, PublishedBaseManager
 
 class MyModelManager(PublishedBaseManager):
-    def select_published(queryset):
+    def select_published(self, queryset):
         return queryset  # TODO: Custom publication logic here.
 
 class MyModel(PublishedBase):
