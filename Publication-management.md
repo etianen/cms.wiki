@@ -68,7 +68,7 @@ be *published*.
 from cms.models import OnlineBase, OnlineBaseManager
 
 class MyModelManager(OnlineBaseManager):
-    def select_publised(queryset):
+    def select_published(queryset):
         return super(MyModelManager, self).select_published(queryset).filter(
             is_really_published = True,
         )
