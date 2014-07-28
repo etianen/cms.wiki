@@ -26,7 +26,7 @@ If you want to work with a more minimal installation, checkout the more advanced
 
 ## Creating a new etianen-cms project
 
-etianen-cms comes with a command-line utility to make setting up a new CMS project easy. You can create a new project by running the following command in your terminal.
+etianen-cms comes with a command-line utility to make setting up a new CMS project easy. You can create a new project by running the following command in your terminal from within your activated virtual environment.
 
 ```
 start_cms_project.py your_project .
