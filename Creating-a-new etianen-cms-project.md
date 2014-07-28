@@ -37,7 +37,7 @@ The layout of the new project is similar to the one created by the `django-admin
 
 ## Setting up version control
 
-Using version control is always recommended. The standard CMS project layout creates two Django settings files under `settings/production.py`, and `settings/local.py`. The `local.py` settings file should be excluded from version control, since it's purpose is to provide machine-specific settings that override the defaults in `production.py`. If you're using Git, then these files should already have been excluded from version control.
+Using version control is always recommended. The standard CMS project layout creates two Django settings files under `settings/production.py`, and `settings/local.py`. The `local.py` settings file should be excluded from version control, since it's purpose is to provide machine-specific settings that override the defaults in `production.py`. If you're using Git, then these files should already have been excluded from version control when you project was first created.
 
 
 ## Configuring your project settings
