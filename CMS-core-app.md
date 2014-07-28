@@ -10,9 +10,10 @@ the other built-in apps, as well as providing the functionality that allows the 
 
 The following steps will install the core cms app:
 
-1. Add `"cms.core"` to your `INSTALLED_APPS` settings.
-2. Add `"cms.apps.pages.context_processors.settings"` to your `TEMPLATE_CONTEXT_PROCESSORS` setting.
-3. Add `"django.core.context_processors.request"` to your `TEMPLATE_CONTEXT_PROCESSORS` setting.
+1. Run `pip install etianen-cms` to install the core libraries. To install all the optional dependencies, run `pip install etianen-cms[full]`.
+2. Add `"cms.core"` to your `INSTALLED_APPS` settings.
+3. Add `"cms.apps.pages.context_processors.settings"` to your `TEMPLATE_CONTEXT_PROCESSORS` setting.
+4. Add `"django.core.context_processors.request"` to your `TEMPLATE_CONTEXT_PROCESSORS` setting.
 
 
 ## CMS features

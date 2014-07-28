@@ -11,7 +11,6 @@ the installion guide has been split over several different wiki pages, listed be
 
 1. Install [Django](http://www.djangoproject.com/)
 2. Install the [[CMS core app]]
-3. Install [django-optimizations](https://github.com/etianen/django-optimizations)
 
 
 ## Optional installation steps
